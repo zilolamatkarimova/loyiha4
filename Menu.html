@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ipak Yo'li - Menu Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="logo">
+      <img src="media/Снимок экрана 2026-11-30 185620.png" alt="Ipak Yo'li Logo" />
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Menu.html" class="active">Menu</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="order-btn" id="order-btn">Orders (<span id="order-count">0</span>)</button>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="conveyor-hero" id="conveyor-hero">
+    <div class="category-bar">
+      <button class="cat-pill active" data-filter="National Foods">National Foods</button>
+      <button class="cat-pill" data-filter="Turkish Foods">Turkish Foods</button>
+      <button class="cat-pill" data-filter="Fast Foods">Fast Foods</button>
+      <button class="cat-pill" data-filter="Salads">Salads</button>
+      <button class="cat-pill" data-filter="Drinks">Drinks</button>
+    </div>
+
+    <h1 class="bg-display-title" id="bg-title">National Foods</h1>
+
+    <div class="plates-track" id="plates-track">
+      <!-- National Foods -->
+      <div class="plate-item" data-cat="National Foods" data-name="Qozon Kabob" data-price="50,000 UZS">
+        <img src="media/r4-removebg-preview.png" alt="Qozon Kabob" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Baliq" data-price="45,000 UZS">
+        <img src="media/r5-removebg-preview.png" alt="Baliq" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Sho'rva" data-price="30,000 UZS">
+        <img src="media/r6-removebg-preview.png" alt="Sho'rva" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Steak" data-price="95,000 UZS">
+        <img src="media/r7-removebg-preview.png" alt="Steak" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Palov" data-price="25,000 UZS">
+        <img src="media/r9-removebg-preview.png" alt="Palov" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Steamed Manti" data-price="38,000 UZS">
+        <img src="media/r10-removebg-preview.png" alt="Steamed Manti" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Tuhum Barak" data-price="35,000 UZS">
+        <img src="media/r11-removebg-preview.png" alt="Tuhum Barak" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Besh barmaq" data-price="50,000 UZS">
+        <img src="media/r12-removebg-preview.png" alt="Besh barmaq" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Bag'ir" data-price="20,000 UZS">
+        <img src="media/r14-removebg-preview.png" alt="Bag'ir" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="No'xat sho'rva" data-price="30,000 UZS">
+        <img src="media/r15-removebg-preview.png" alt="No'xat sho'rva" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Somsa" data-price="8,000 UZS">
+        <img src="media/u1-removebg-preview.png" alt="Somsa" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Mastava" data-price="30,000 UZS">
+        <img src="media/u3-removebg-preview.png" alt="Mastava" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Shvit oshi" data-price="40,000 UZS">
+        <img src="media/u4-removebg-preview.png" alt="Shvit oshi" />
+      </div>
+      <div class="plate-item" data-cat="National Foods" data-name="Lag'mon" data-price="30,000 UZS">
+        <img src="media/u5-removebg-preview.png" alt="Lag'mon" />
+      </div>
+
+      <!-- Turkish Foods -->
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Karniyarik" data-price="75,000 UZS">
+        <img src="media/t2-removebg-preview.png" alt="Karniyarik" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Mercimek Korbasi" data-price="30,000 UZS">
+        <img src="media/t1-removebg-preview.png" alt="Mercimek Korbasi" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Tarhana Sho'rvasi" data-price="40,000 UZS">
+        <img src="media/t3-removebg-preview.png" alt="Tarhana Sho'rvasi" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Turkish Gozleme" data-price="35,000 UZS">
+        <img src="media/t4-removebg-preview.png" alt="Turkish Gozleme" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Kisir" data-price="45,000 UZS">
+        <img src="media/t5-removebg-preview.png" alt="Kisir" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Borek" data-price="55,000 UZS">
+        <img src="media/t6-removebg-preview.png" alt="Borek" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Pazi yemegi" data-price="95,000 UZS">
+        <img src="media/t7-removebg-preview.png" alt="Pazi yemegi" />
+      </div>
+      <div class="plate-item" data-cat="Turkish Foods" data-name="Kebab" data-price="70,000 UZS">
+        <img src="media/t8-removebg-preview.png" alt="Kebab" />
+      </div>
+
+      <!-- Fast Foods -->
+      <div class="plate-item" data-cat="Fast Foods" data-name="Pizza" data-price="60,000 UZS">
+        <img src="media/f2-removebg-preview.png" alt="Pizza" />
+      </div>
+      <div class="plate-item" data-cat="Fast Foods" data-name="Italian Pizza" data-price="65,000 UZS">
+        <img src="media/f3-removebg-preview.png" alt="Italian Pizza" />
+      </div>
+      <div class="plate-item" data-cat="Fast Foods" data-name="Kfc with french fries" data-price="35,000 UZS">
+        <img src="media/f4-removebg-preview (1).png" alt="Kfc with french fries" />
+      </div>
+      <div class="plate-item" data-cat="Fast Foods" data-name="Kfc/chicken legs" data-price="45,000 UZS">
+        <img src="media/f5-Photoroom.png" alt="Kfc/chicken legs" />
+      </div>
+      <div class="plate-item" data-cat="Fast Foods" data-name="French fries" data-price="25,000 UZS">
+        <img src="media/f6-Photoroom.png" alt="French fries" />
+      </div>
+      <div class="plate-item" data-cat="Fast Foods" data-name="Cheeseburger" data-price="42,000 UZS">
+        <img src="media/f7-Photoroom.png" alt="Cheeseburger" />
+      </div>
+      <div class="plate-item" data-cat="Fast Foods" data-name="Omelette" data-price="20,000 UZS">
+        <img src="media/f9-Photoroom.png" alt="Omelette" />
+      </div>
+
+      <!-- Salads -->
+      <div class="plate-item" data-cat="Salads" data-name="Achichuk Salad" data-price="18,000 UZS">
+        <img src="media/s1-Photoroom.png" alt="Achichuk Salad" />
+      </div>
+      <div class="plate-item" data-cat="Salads" data-name="Greek Olive Bowl" data-price="28,000 UZS">
+        <img src="media/s2-Photoroom.png" alt="Greek Olive Bowl" />
+      </div>
+      <div class="plate-item" data-cat="Salads" data-name="Sezar salad" data-price="30,000 UZS">
+        <img src="media/s3-Photoroom.png" alt="Sezar salad" />
+      </div>
+      <div class="plate-item" data-cat="Salads" data-name="Fruit salad" data-price="35,000 UZS">
+        <img src="media/s4-Photoroom.png" alt="Fruit salad" />
+      </div>
+
+      <!-- Drinks -->
+      <div class="plate-item" data-cat="Drinks" data-name="Green Tea" data-price="12,000 UZS">
+        <img src="media/d1-Photoroom.png" alt="Green Tea" />
+      </div>
+      <div class="plate-item" data-cat="Drinks" data-name="Ginger tea" data-price="22,000 UZS">
+        <img src="media/d2-Photoroom.png" alt="Ginger tea" />
+      </div>
+      <div class="plate-item" data-cat="Drinks" data-name="Black coffee" data-price="25,000 UZS">
+        <img src="media/d3-Photoroom.png" alt="Black coffee" />
+      </div>
+      <div class="plate-item" data-cat="Drinks" data-name="Cappucino" data-price="45,000 UZS">
+        <img src="media/d4-Photoroom.png" alt="Cappucino" />
+      </div>
+      <div class="plate-item" data-cat="Drinks" data-name="Matcha" data-price="30,000 UZS">
+        <img src="media/d5-Photoroom.png" alt="Matcha" />
+      </div>
+      <div class="plate-item" data-cat="Drinks" data-name="Strawberry Milkshake" data-price="30,000 UZS">
+        <img src="media/d6-Photoroom.png" alt="Strawberry Milkshake" />
+      </div>
+      <div class="plate-item" data-cat="Drinks" data-name="Banana Milkshake" data-price="30,000 UZS">
+        <img src="media/d7-Photoroom.png" alt="Banana Milkshake" />
+      </div>
+    </div>
+
+    <div class="dish-info-card" id="dish-info-card">
+      <div class="dish-text">
+        <h2 id="active-dish-name">Qozon Kabob</h2>
+        <p class="dish-price">Price: <span id="active-dish-price">45,000 UZS</span></p>
+      </div>
+      <button class="dish-order-btn" id="active-order-btn">Order</button>
+    </div>
+
+    <button class="arrow-btn prev-btn" id="prev-btn">❮</button>
+    <button class="arrow-btn next-btn" id="next-btn">❯</button>
+
+    <div class="bottom-ticker">
+      <span>Authentic Silk Road Recipes</span>
+      <span>•</span>
+      <span>Freshly Prepared Daily</span>
+      <span>•</span>
+      <span>Traditional Tandoor & Kazan</span>
+      <span>•</span>
+      <span>Halal Certified</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ipak Yo'li Restaurant - Contact Us</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="contact-section" id="contact">
+        <div class="container">
+            
+            <div class="section-header">
+                <span class="sub-title">GET IN TOUCH</span>
+                <h1 class="main-title">Contact Us & Reservations</h1>
+                <p class="description">Have a question about our authentic Uzbek dishes or want to reserve a table in the heart of Samarkand? Reach out to us.</p>
+            </div>
+
+            <div class="contact-grid">
+                
+                <div class="contact-info-wrapper">
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Our Location</h3>
+                                <p>Registan Street 15, Samarkand, Uzbekistan</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Phone Number</h3>
+                                <p>+998 (99) 961 32 93</p>
+                                <p>+998 (94) 315 37 00</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Opening Hours</h3>
+                                <p>Mon - Sun: 7:00 AM - 11:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe 
+                            src="https://google.com" 
+                            width="100%" 
+                            height="220" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" novalidate>
+                        <div class="form-tabs">
+                            <button type="button" class="tab-btn active" data-type="reservation">Book a Table</button>
+                            <button type="button" class="tab-btn" data-type="message">Send Message</button>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="e.g. Azizbek Karimov" required>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+998 90 000 00 00" required>
+                            </div>
+                            <div class="input-group" id="guestsGroup">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests">
+                                    <option value="2">2 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="6">6 People</option>
+                                    <option value="8+">8+ People (VIP)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-group" id="dateGroup">
+                            <label for="date">Date & Time</label>
+                            <input type="datetime-local" id="date">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="message">Special Requests or Message</label>
+                            <textarea id="message" rows="4" placeholder="Write your message or special dietary requests..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Book a Table</button>
+                        
+                        <div id="formFeedback" class="feedback-message"></div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
